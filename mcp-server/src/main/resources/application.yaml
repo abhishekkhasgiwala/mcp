@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/activiti
+    username: activiti
+    password: activiti
+    driver-class-name: org.postgresql.Driver
+
+  jdbc:
+    template:
+      fetch-size: 100
+
+logging:
+  level:
+    org.springframework.jdbc.core: DEBUG

@@ -1,0 +1,22 @@
+{
+  "name": "activiti-case-intelligence",
+  "description": "MCP server providing AI tools for querying Activiti BPM case and transaction data",
+  "version": "1.0.0",
+  "endpoint": "http://localhost:8080/mcp/tool",
+  "tools": [
+    {
+      "name": "get_case_summary",
+      "description": "Retrieve high-level summary of an Activiti BPM case by caseId",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "caseId": {
+            "type": "string",
+            "description": "Activiti process instance ID"
+          }
+        },
+        "required": ["caseId"]
+      }
+    }
+  ]
+}

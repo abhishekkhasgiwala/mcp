@@ -1,0 +1,7 @@
+POST http://localhost:8080/mcp/tool
+Content-Type: application/json
+
+{
+  "toolName": "get_case_summary",
+  "payload": "CASE-1001"
+}
